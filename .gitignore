@@ -1,0 +1,14 @@
+.env
+.env.*
+*.log
+*.sql
+*.dump
+*.db
+*.db-wal
+*.db-shm
+library/
+upload/
+postgres/
+backups/
+private/
+docker-compose.override.yml
